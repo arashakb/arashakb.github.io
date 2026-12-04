@@ -6,15 +6,16 @@ module Jekyll
       require 'digest/md5'
       require 'pathname'
 
-      attr_accessor :file_name, :directory
+      attr_accessor :file_name, :directory, :salt
 
-      def initialize(file_name:, directory: nil)
+      def initialize(file_name:, directory: nil, salt: '')
         self.file_name = file_name
         self.directory = directory
+        self.salt = salt
       end
 
       def digest!
-        [file_name, '?', Digest::MD5.hexdigest(file_contents)].join
+        [file_name, '?', Digest::MD5.hexdigest(file_contents + salt.to_s)].join
       end
 
       private
@@ -39,11 +40,21 @@ module Jekyll
     end
 
     def bust_file_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: nil).digest!
+      CacheDigester.new(file_name: file_name, directory: nil, salt: build_salt).digest!
     end
 
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      CacheDigester.new(file_name: file_name, directory: '_sass', salt: build_salt).digest!
+    end
+
+    private
+
+    # The deploy runs PurgeCSS after the build, which rewrites the CSS files, so a hash of
+    # the source files can stay the same while the served CSS changes. Mixing in the build
+    # time gives every deploy fresh asset URLs, so browsers never pair new HTML with old CSS.
+    def build_salt
+      site = @context.registers[:site]
+      site && site.time ? site.time.to_i.to_s : ''
     end
   end
 end

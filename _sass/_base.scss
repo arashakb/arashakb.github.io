@@ -1481,9 +1481,32 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   }
 }
 
-// Education | Experience side by side (stacks below the md breakpoint)
+// Education | Experience side by side (stacks below the md breakpoint).
+// On desktop both columns end at the same height: the shorter column's cards stretch to fill.
 .edu-exp-row {
   margin-top: 2rem;
+}
+@media (min-width: 768px) {
+  .edu-exp-row > .col-md-6 {
+    display: flex;
+    flex-direction: column;
+  }
+  .edu-exp-row .experience-list {
+    flex: 1 1 auto;
+  }
+  .edu-exp-row .exp-item {
+    flex: 1 1 auto;
+  }
+}
+
+// Divider between the preprint and conference groups in Selected Publications
+.selected-pubs > .publications {
+  margin-top: 1.25rem;
+}
+.pub-divider {
+  border: 0;
+  border-top: 1px solid var(--global-divider-color);
+  margin: 0.25rem 0 0;
 }
 
 // Visitor globe at the bottom of the about page
@@ -1491,7 +1514,6 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   max-width: 300px;
   margin: 0 auto;
   padding-top: 2.5rem;
-  text-align: center;
 }
 .exp-org {
   font-size: 0.82rem;
@@ -1502,9 +1524,9 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   color: var(--global-theme-color);
 }
 .exp-desc {
-  font-size: 0.92rem;
-  margin-top: 8px;
-  line-height: 1.55;
+  font-size: 0.82rem;
+  margin-top: 4px;
+  line-height: 1.5;
   color: var(--global-text-color);
 }
 
