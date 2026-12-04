@@ -10,7 +10,7 @@ last_name: Akbari
 contact_note: >
   Best way to reach me is via e-mail.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Arash Akbari is a PhD student in Computer Engineering at Northeastern University, advised by Prof. Yanzhi Wang. His research focuses on vision-language-action (VLA) models, world action models, and making physical AI efficient and practical for real-world deployment.
+  Arash Akbari is a PhD student in Computer Engineering at Northeastern University, advised by Prof. Yanzhi Wang. His research focuses on Vision-Language-Action (VLA) models, World Action Models (WAM), and making physical AI efficient and practical for real-world deployment.
 footer_text:
 keywords: Arash Akbari, Northeastern University, Yanzhi Wang, PhD, Computer Engineering, vision-language-action, VLA, world action models, world models, efficient deep learning, foundation models, physical AI, robotics, model compression, quantization
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
