@@ -734,10 +734,21 @@ footer.sticky-bottom {
       margin-bottom: 1rem;
 
       .preview {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: 170px;
+        margin: 0 auto 0.5rem;
+        background-color: #fff;
       }
 
       .abbr {
         margin-bottom: 0.5rem;
+
+        figure {
+          margin: 0;
+        }
 
         abbr {
           display: inline-block;
@@ -1457,6 +1468,31 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
 }
 .full-list-link::before { content: "— "; color: var(--global-text-color-light, #6c757d); }
 .full-list-link:hover { text-decoration: underline; }
+.equal-contrib-note {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--global-text-color-light, #6c757d);
+  vertical-align: middle;
+}
+@media (min-width: 576px) {
+  .equal-contrib-note {
+    float: right;
+    line-height: 2.2rem;
+  }
+}
+
+// Education | Experience side by side (stacks below the md breakpoint)
+.edu-exp-row {
+  margin-top: 2rem;
+}
+
+// Visitor globe at the bottom of the about page
+.visitor-globe {
+  max-width: 300px;
+  margin: 0 auto;
+  padding-top: 2.5rem;
+  text-align: center;
+}
 .exp-org {
   font-size: 0.82rem;
   color: var(--global-text-color);

@@ -110,18 +110,25 @@ layout: default
         <a href="https://scholar.google.com/citations?user=1TbdBBwAAAAJ&hl=en"
            class="full-list-link"
            target="_blank" rel="noopener">see all publications</a>
+        <small class="equal-contrib-note">* Equal Contribution</small>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
 
     <!-- Education -->
     {% if page.experience %}
-      <h2 id="education">Education</h2>
-      {% include education_section.liquid %}
+      <div class="row edu-exp-row">
+        <div class="col-md-6">
+          <h2 id="education">Education</h2>
+          {% include education_section.liquid %}
+        </div>
 
-      <!-- Experience -->
-      <h2 id="experience">Experience</h2>
-      {% include experience_section.liquid %}
+        <!-- Experience -->
+        <div class="col-md-6">
+          <h2 id="experience">Experience</h2>
+          {% include experience_section.liquid %}
+        </div>
+      </div>
     {% endif %}
 
     <!-- Social -->
@@ -134,8 +141,9 @@ layout: default
     {% endif %}
 
 
-    <div class="map-container" style="max-width: 500px; margin: 0 auto; padding-top: 40px">
-      <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=vjp5GNVe2UXyjDmAHLgKg5Kc3tVYSO_8a08pK_u6TJ0&cmo=1f1def'></script>
+    <!-- Visitor globe (ClustrMaps). Leave the widget's canvas unstyled: size overrides break the WebGL globe. -->
+    <div class="visitor-globe">
+      <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=heLmbJQhDol7RcslGWIytLJdc1PNM2rukqc6cBp14Vg"></script>
     </div>
 
 
