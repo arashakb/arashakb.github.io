@@ -1452,6 +1452,23 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   border-radius: 999px;
   margin-top: 2px;
 }
+// Experience cards keep their dates on the title row, so each card is one line shorter
+// and the Education cards beside them don't have to stretch as much to end level.
+.exp-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.exp-head .exp-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.exp-head .exp-dates {
+  flex: 0 0 auto;
+  margin-top: 0;
+  white-space: nowrap;
+}
 .news-logo {
   height: 1.15rem;
   width: auto;
