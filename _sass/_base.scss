@@ -1526,13 +1526,13 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   margin: 0.25rem 0 0;
 }
 
-// Visitor map at the bottom of the about page. The widget builds its map image at this exact width.
+// Visitor map on the about page, between Education/Experience and the contact links. The widget builds its map image at this exact width.
 .visitor-map {
   position: relative;
   width: 340px;
   max-width: 100%;
-  margin: 0 auto;
-  padding-top: 2.5rem;
+  margin: 0 auto 1.25rem;
+  padding-top: 0.75rem; // no bottom padding: the ::after patch below is anchored to the map's bottom edge
 }
 // The map image has +/- zoom buttons drawn into its bottom-left corner, but zooming is off in this
 // widget, so paint over them with the ocean colour (open sea there, no visitor dots to hide).
