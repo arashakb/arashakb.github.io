@@ -1526,11 +1526,31 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   margin: 0.25rem 0 0;
 }
 
-// Visitor globe at the bottom of the about page
-.visitor-globe {
-  max-width: 300px;
+// Visitor map at the bottom of the about page. The widget builds its map image at this exact width.
+.visitor-map {
+  position: relative;
+  width: 340px;
+  max-width: 100%;
   margin: 0 auto;
   padding-top: 2.5rem;
+}
+// The map image has +/- zoom buttons drawn into its bottom-left corner, but zooming is off in this
+// widget, so paint over them with the ocean colour (open sea there, no visitor dots to hide).
+.visitor-map::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 24px;
+  height: 42px;
+  background: #ffffff;
+  z-index: 2;
+  pointer-events: none;
+}
+// The map is white with grey land; dark mode inverts it so the sea matches the page background
+// (#1c1c1d) and hue-rotate turns the visitor dots back to orange.
+html[data-theme="dark"] .visitor-map {
+  filter: invert(0.89) hue-rotate(180deg);
 }
 .exp-org {
   font-size: 0.82rem;

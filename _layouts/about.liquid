@@ -141,17 +141,11 @@ layout: default
     {% endif %}
 
 
-    <!-- Visitor globe (MapMyVisitors; same site ID as the old, now-defunct ClustrMaps widget).
-         Don't resize the globe itself: size overrides break it. The widget only reveals the globe once
-         its whole box is on screen, which is easy to miss. Capping the box's height (the globe still
-         draws at full size, into the margin below) makes it appear as soon as its top scrolls into view.
-         The rule is inline because PurgeCSS strips rules for classes that only the widget's JS creates. -->
-    <style>
-      .visitor-globe { display: flow-root; } /* keeps the margin below inside the container */
-      .visitor-globe .mmvst_outer { height: 100px !important; margin-bottom: 225px !important; }
-    </style>
-    <div class="visitor-globe">
-      <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=heLmbJQhDol7RcslGWIytLJdc1PNM2rukqc6cBp14Vg"></script>
+    <!-- Visitor map (MapMyVisitors flat map; the same site ID the old ClustrMaps map used since Oct 2025).
+         Options in the URL: co = ocean colour, cl = land colour, t=n hides the visitor-count text,
+         w=a sizes the map to its container (.visitor-map in _base.scss). -->
+    <div class="visitor-map">
+      <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=heLmbJQhDol7RcslGWIytLJdc1PNM2rukqc6cBp14Vg&co=ffffff&cl=c3cad3&t=n&w=a"></script>
     </div>
 
 
