@@ -7,8 +7,6 @@ first_name: Arash
 middle_name:
 last_name: Akbari
 
-contact_note: >
-  Best way to reach me is via e-mail.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Arash Akbari is a PhD student in Computer Engineering at Northeastern University, advised by Prof. Yanzhi Wang. His research focuses on Vision-Language-Action (VLA) models, World Action Models (WAM), and making physical AI efficient and practical for real-world deployment.
 footer_text:

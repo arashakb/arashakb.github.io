@@ -132,18 +132,25 @@ layout: default
     {% endif %}
 
     <!-- Visitor map (MapMyVisitors flat map; the same site ID the old ClustrMaps map used since Oct 2025).
-         Options in the URL: co = ocean colour, cl = land colour, t=n hides the visitor-count text,
-         w=a sizes the map to its container (.visitor-map in _base.scss). -->
+         Options in the URL: co = sea colour, cl = land colour (the site's green text colour, #226d52),
+         t=n hides the visitor-count text, w=a sizes the map to its container (.visitor-map in _base.scss).
+         Dark mode swaps in the same map drawn in the dark theme's colours (sea #1c1c1d, land #3a957a).
+         These rules are inline because PurgeCSS strips rules for classes that only the widget's JS creates. -->
+    <style>
+      html[data-theme="dark"] .visitor-map .mapmyvisitors-map-container { background-color: #1c1c1d !important; }
+      html[data-theme="dark"] .visitor-map .mapmyvisitors-map {
+        background-image: url("https://mapmyvisitors.com/generated_content/backs/bg-w_340-co_1c1c1d-cl_3a957a.png") !important;
+        background-size: 100% auto;
+      }
+    </style>
     <div class="visitor-map">
-      <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=heLmbJQhDol7RcslGWIytLJdc1PNM2rukqc6cBp14Vg&co=ffffff&cl=c3cad3&t=n&w=a"></script>
+      <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=heLmbJQhDol7RcslGWIytLJdc1PNM2rukqc6cBp14Vg&co=ffffff&cl=226d52&t=n&w=a"></script>
     </div>
 
     <!-- Social -->
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
       </div>
     {% endif %}
 

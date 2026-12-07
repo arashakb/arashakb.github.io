@@ -1535,7 +1535,8 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   padding-top: 0.75rem; // no bottom padding: the ::after patch below is anchored to the map's bottom edge
 }
 // The map image has +/- zoom buttons drawn into its bottom-left corner, but zooming is off in this
-// widget, so paint over them with the ocean colour (open sea there, no visitor dots to hide).
+// widget, so paint over them with the sea colour, which is the page background in both themes
+// (open sea there, no visitor dots to hide).
 .visitor-map::after {
   content: "";
   position: absolute;
@@ -1543,14 +1544,9 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   bottom: 0;
   width: 24px;
   height: 42px;
-  background: #ffffff;
+  background: var(--global-bg-color);
   z-index: 2;
   pointer-events: none;
-}
-// The map is white with grey land; dark mode inverts it so the sea matches the page background
-// (#1c1c1d) and hue-rotate turns the visitor dots back to orange.
-html[data-theme="dark"] .visitor-map {
-  filter: invert(0.89) hue-rotate(180deg);
 }
 .exp-org {
   font-size: 0.82rem;
