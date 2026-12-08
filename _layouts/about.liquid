@@ -131,6 +131,18 @@ layout: default
       </div>
     {% endif %}
 
+    <!-- Academic Services -->
+    {% if page.services %}
+      <h2 id="services">Academic Services</h2>
+      {% include services_section.liquid %}
+    {% endif %}
+
+    <!-- Misc -->
+    {% if page.misc %}
+      <h2 id="misc">Misc</h2>
+      {% include misc_section.liquid %}
+    {% endif %}
+
     <!-- Visitor map (MapMyVisitors flat map; the same site ID the old ClustrMaps map used since Oct 2025).
          Options in the URL: co = sea colour, cl = land colour (the site's green text colour, #226d52),
          t=n hides the visitor-count text, w=a sizes the map to its container (.visitor-map in _base.scss).

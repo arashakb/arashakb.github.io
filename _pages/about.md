@@ -16,6 +16,8 @@ profile:
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 experience: true # includes the education and research experience section
+services: true # includes the academic services section (_includes/services_section.liquid)
+misc: true # includes the misc section (_includes/misc_section.liquid)
 social: true # includes social icons at the bottom of the page
 ---
 
