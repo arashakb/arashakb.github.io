@@ -25,4 +25,6 @@ My recent work covers low-bit quantization and distillation of these models, fas
 
 I earned my M.S. in Computer Engineering from [Northeastern University](https://www.northeastern.edu/) and my B.Sc. in Computer Science from the [University of Tehran](https://en.wikipedia.org/wiki/University_of_Tehran), and I was a Research Intern at [Honda Research Institute USA](https://usa.honda-ri.com).
 
+<p class="seeking-note">I am actively seeking research internship opportunities for Summer 2027.</p>
+
 Feel free to reach out via email if you'd like to discuss research or potential collaborations.

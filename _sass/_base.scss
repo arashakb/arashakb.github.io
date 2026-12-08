@@ -1475,6 +1475,13 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   vertical-align: -0.2rem;
   margin-right: 0.3rem;
 }
+// Red "seeking internships" note in the About intro (_pages/about.md).
+// Dark mode uses a lighter red so it stays readable on the dark background.
+.seeking-note {
+  color: #c62828;
+  font-weight: 600;
+}
+html[data-theme="dark"] .seeking-note { color: #ff6b6b; }
 .full-list-link {
   font-size: 0.78rem;
   font-weight: 400;
