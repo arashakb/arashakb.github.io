@@ -1425,6 +1425,17 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   max-height: 100%;
   object-fit: contain;
 }
+// Logos that are already a coloured square tile (Northeastern's red "N") fill the whole box,
+// with no padding or border, so they show as a rounded tile.
+.exp-logo.exp-logo-fill {
+  padding: 0;
+  border: 0;
+}
+.exp-logo.exp-logo-fill img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .exp-body {
   flex: 1 1 auto;
   min-width: 0;
