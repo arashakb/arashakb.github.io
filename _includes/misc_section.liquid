@@ -1,47 +1,44 @@
-<p class="misc-text">In my free time, I enjoy listening to audiobooks, weightlifting, and playing guitar.</p>
-<!-- Icons drawn for this site (24x24 line icons in the theme colour), so there is nothing to license. -->
-<div class="misc-items">
-  <div class="misc-item">
-    <span class="misc-icon" aria-hidden="true">
-      <!-- Audiobooks: headphones around an open book -->
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M4.5 13.5V11a7.5 7.5 0 0 1 15 0v2.5" />
-        <rect x="3" y="12.5" width="3.5" height="6" rx="1.5" />
-        <rect x="17.5" y="12.5" width="3.5" height="6" rx="1.5" />
-        <path d="M8.5 14.2c1.2-.6 2.4-.6 3.5.3v5c-1.1-.9-2.3-.9-3.5-.3z" />
-        <path d="M15.5 14.2c-1.2-.6-2.4-.6-3.5.3v5c1.1-.9 2.3-.9 3.5-.3z" />
-      </svg>
-    </span>
-    <span class="misc-label">Audiobooks</span>
-  </div>
-  <div class="misc-item">
-    <span class="misc-icon" aria-hidden="true">
-      <!-- Weightlifting: a dumbbell, tilted -->
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <g transform="rotate(-45 12 12)">
-          <path d="M7.5 12h9" />
-          <rect x="5" y="7" width="2.5" height="10" rx="1" />
-          <rect x="16.5" y="7" width="2.5" height="10" rx="1" />
-          <rect x="2.5" y="9" width="2.5" height="6" rx="1" />
-          <rect x="19" y="9" width="2.5" height="6" rx="1" />
-        </g>
-      </svg>
-    </span>
-    <span class="misc-label">Weightlifting</span>
-  </div>
-  <div class="misc-item">
-    <span class="misc-icon" aria-hidden="true">
-      <!-- Guitar: an acoustic guitar, tilted -->
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <g transform="rotate(40 12 12)">
-          <path d="M9.385 14.513A3.3 3.3 0 1 1 14.615 14.513A4.2 4.2 0 1 1 9.385 14.513Z" />
-          <circle cx="12" cy="16.3" r="1.2" />
-          <path d="M12 9.2V4" />
-          <rect x="10.9" y="1.5" width="2.2" height="2.5" rx=".7" />
-          <path d="M10.8 19.7h2.4" />
-        </g>
-      </svg>
-    </span>
-    <span class="misc-label">Guitar</span>
-  </div>
-</div>
+{% comment %}
+  One sentence with small inline icons (drawn for this site, so there is nothing to license).
+  Each icon has its own colours; sizing is in .misc-icon in _base.scss.
+{% endcomment %}
+<p class="misc-text">
+  In my free time, I enjoy listening to
+  <span class="misc-icon" aria-hidden="true"
+    ><!-- Audiobooks: headphones around an open book -->
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 13.5V11a7.5 7.5 0 0 1 15 0v2.5" stroke="#6a4fd0" />
+      <rect x="3" y="12.5" width="3.5" height="6" rx="1.5" fill="#9b87ec" stroke="#6a4fd0" />
+      <rect x="17.5" y="12.5" width="3.5" height="6" rx="1.5" fill="#9b87ec" stroke="#6a4fd0" />
+      <path d="M8.5 14.2c1.2-.6 2.4-.6 3.5.3v5c-1.1-.9-2.3-.9-3.5-.3z" fill="#f2b84b" stroke="#c0841a" />
+      <path d="M15.5 14.2c-1.2-.6-2.4-.6-3.5.3v5c1.1-.9 2.3-.9 3.5-.3z" fill="#f2b84b" stroke="#c0841a" />
+    </svg></span
+  >
+  audiobooks,
+  <span class="misc-icon" aria-hidden="true"
+    ><!-- Weightlifting: a dumbbell, tilted -->
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-45 12 12)">
+        <path d="M7.5 12h9" stroke="#8a929e" />
+        <rect x="5" y="7" width="2.5" height="10" rx="1" fill="#ef6a4c" stroke="#c23f22" />
+        <rect x="16.5" y="7" width="2.5" height="10" rx="1" fill="#ef6a4c" stroke="#c23f22" />
+        <rect x="2.5" y="9" width="2.5" height="6" rx="1" fill="#ef6a4c" stroke="#c23f22" />
+        <rect x="19" y="9" width="2.5" height="6" rx="1" fill="#ef6a4c" stroke="#c23f22" />
+      </g>
+    </svg></span
+  >
+  weightlifting, and playing
+  <span class="misc-icon" aria-hidden="true"
+    ><!-- Guitar: an acoustic guitar, tilted -->
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(40 12 12)">
+        <path d="M12 9.2V4" stroke="#8a5a1c" />
+        <rect x="10.9" y="1.5" width="2.2" height="2.5" rx=".7" fill="#6b4413" stroke="#6b4413" />
+        <path d="M9.385 14.513A3.3 3.3 0 1 1 14.615 14.513A4.2 4.2 0 1 1 9.385 14.513Z" fill="#e0a04a" stroke="#8a5a1c" />
+        <circle cx="12" cy="16.3" r="1.2" fill="#5a3a12" stroke="#5a3a12" />
+        <path d="M10.8 19.7h2.4" stroke="#5a3a12" />
+      </g>
+    </svg></span
+  >
+  guitar.
+</p>
