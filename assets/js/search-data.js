@@ -34,6 +34,9 @@ ninja.data = [{
           section: "News",},{id: "news-actquant-and-palette-got-accepted-in-neurips-2026-see-you-in-atlanta",
           title: 'ActQuant and Palette got accepted in NeurIPS 2026! See you in Atlanta!',
           description: "",
+          section: "News",},{id: "news-flash-wam-phyground-and-bitnest-got-accepted-in-iclr-2027",
+          title: 'Flash-WAM, PhyGround, and BitNest got accepted in ICLR 2027!',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
