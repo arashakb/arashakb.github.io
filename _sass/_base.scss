@@ -1499,6 +1499,8 @@ html[data-theme="dark"] .exp-logo { background: #ffffff; }
   vertical-align: -0.2rem;
   margin-right: 0.3rem;
 }
+// The ICLR emblem is black, so flip it to white in dark mode.
+html[data-theme="dark"] .news-logo-iclr { filter: invert(1); }
 // Red "seeking internships" note in the About intro (_pages/about.md).
 // Dark mode uses a lighter red so it stays readable on the dark background.
 .seeking-note {
